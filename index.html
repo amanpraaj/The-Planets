@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="w-full h-screen overflow-hidden">
+      <div class="w-full h-screen absolute top-0 left-0 z-[2] text-white">
+        <nav class="w-full flex justify-between items-center py-10 px-10">
+          <h3>Planets</h3>
+          <div class="flex gap-6">
+            <a class="tex-sm" href="#">Home</a>
+            <a class="tex-sm" href="#">About</a>
+            <a class="tex-sm" href="#">Contact</a>
+          </div>
+        </nav>
+        <div class="absolute top-[10%] left-1/2 -translate-x-1/2 text-center">
+          <div class="w-full h-[6em] overflow-hidden">
+            <h1 class="heading h-full text-8xl font-light tracking-tighter font-['Bellina']">Earth</h1>
+            <h1 class="heading h-full text-8xl font-light tracking-tighter font-['Bellina']">Scilla</h1>
+            <h1 class="heading h-full text-8xl font-light tracking-tighter font-['Bellina']">Volcanic</h1>
+            <h1 class="heading h-full text-8xl font-light tracking-tighter font-['Bellina']">Venus</h1>
+          </div>
+          <p class="text-sm font-['Gilroy']">
+            Lorem, ipsum dolor sit amet consecteture.
+          </p>
+          <div
+            class="w-84 h-px bg-gradient-to-r from-transparent via-white to-transparent mt-4"
+          ></div>
+        </div>
+      </div>
+      <canvas></canvas>
+    </div>
+
+    <script type="module" src="main.js"></script>
+  </body>
+</html>
